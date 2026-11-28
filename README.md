@@ -10,7 +10,7 @@ mapping, household consumption and value chain analysis. Happy coding.
 
 ----------------------------------------------------------------------
 
-##### Repos & Gists
+##### Pinned
 
 <a href="https://github.com/seamusrobertmurphy/disturbance-checker#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=disturbance-checker&description_lines_count=3&v=2&theme=dark#gh-dark-mode-only" alt="disturbance-checker" width="32%"/></a><a href="https://github.com/seamusrobertmurphy/disturbance-checker#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=disturbance-checker&description_lines_count=3&v=2&theme=default#gh-light-mode-only" alt="disturbance-checker" width="32%"/></a>
 <a href="https://github.com/seamusrobertmurphy/disturbance-viewer#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=disturbance-viewer&description_lines_count=3&v=3&theme=dark#gh-dark-mode-only" alt="disturbance-viewer" width="32%"/></a><a href="https://github.com/seamusrobertmurphy/disturbance-viewer#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=disturbance-viewer&description_lines_count=3&v=3&theme=default#gh-light-mode-only" alt="disturbance-viewer" width="32%"/></a>
