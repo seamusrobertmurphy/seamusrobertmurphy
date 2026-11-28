@@ -10,7 +10,7 @@ mapping, household consumption and value chain analysis. Happy coding.
 
 ----------------------------------------------------------------------
 
-##### Pinned
+##### Repos & Gists
 
 <a href="https://github.com/seamusrobertmurphy/disturbance-checker#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=disturbance-checker&description_lines_count=3&v=2&theme=dark#gh-dark-mode-only" alt="disturbance-checker" width="32%"/></a><a href="https://github.com/seamusrobertmurphy/disturbance-checker#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=disturbance-checker&description_lines_count=3&v=2&theme=default#gh-light-mode-only" alt="disturbance-checker" width="32%"/></a>
 <a href="https://github.com/seamusrobertmurphy/disturbance-viewer#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=disturbance-viewer&description_lines_count=3&v=3&theme=dark#gh-dark-mode-only" alt="disturbance-viewer" width="32%"/></a><a href="https://github.com/seamusrobertmurphy/disturbance-viewer#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=disturbance-viewer&description_lines_count=3&v=3&theme=default#gh-light-mode-only" alt="disturbance-viewer" width="32%"/></a>
@@ -21,15 +21,10 @@ mapping, household consumption and value chain analysis. Happy coding.
 <a href="https://github.com/seamusrobertmurphy/forest-fire-index-trends#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=forest-fire-index-trends&description_lines_count=3&v=2&theme=dark#gh-dark-mode-only" alt="forest-fire-index-trends" width="32%"/></a><a href="https://github.com/seamusrobertmurphy/forest-fire-index-trends#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=forest-fire-index-trends&description_lines_count=3&v=2&theme=default#gh-light-mode-only" alt="forest-fire-index-trends" width="32%"/></a>
 
 
-----------------------------------------------------------------------
-
-##### Gists
-
 <a href="https://gist.github.com/seamusrobertmurphy/0fb707e830493e5f9373eb8ec0978587#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/gist?id=0fb707e830493e5f9373eb8ec0978587&show_owner=false&v=3&theme=dark#gh-dark-mode-only" alt="lwgeom-geodata-standard" width="49%"/></a><a href="https://gist.github.com/seamusrobertmurphy/0fb707e830493e5f9373eb8ec0978587#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/gist?id=0fb707e830493e5f9373eb8ec0978587&show_owner=false&v=3&theme=default#gh-light-mode-only" alt="lwgeom-geodata-standard" width="49%"/></a>
 <a href="https://gist.github.com/seamusrobertmurphy/0f1dd1e29dddfe3fc9089fb9756032df#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/gist?id=0f1dd1e29dddfe3fc9089fb9756032df&show_owner=false&v=3&theme=dark#gh-dark-mode-only" alt="api-keychain" width="49%"/></a><a href="https://gist.github.com/seamusrobertmurphy/0f1dd1e29dddfe3fc9089fb9756032df#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/gist?id=0f1dd1e29dddfe3fc9089fb9756032df&show_owner=false&v=3&theme=default#gh-light-mode-only" alt="api-keychain" width="49%"/></a>
-
-<a href="https://gist.github.com/seamusrobertmurphy/519e0957117783f4b8dd5cd93d0f1f45#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/gist?id=519e0957117783f4b8dd5cd93d0f1f45&show_owner=false&v=3&theme=dark#gh-dark-mode-only" alt="filetree-cheatsheet" width="49%"/></a><a href="https://gist.github.com/seamusrobertmurphy/519e0957117783f4b8dd5cd93d0f1f45#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/gist?id=519e0957117783f4b8dd5cd93d0f1f45&show_owner=false&v=3&theme=default#gh-light-mode-only" alt="filetree-cheatsheet" width="49%"/></a>
 <a href="https://gist.github.com/seamusrobertmurphy/4a4ffc4ebd795928ca63e9b1def8079f#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/gist?id=4a4ffc4ebd795928ca63e9b1def8079f&show_owner=false&v=3&theme=dark#gh-dark-mode-only" alt="nextcloud-firewall" width="49%"/></a><a href="https://gist.github.com/seamusrobertmurphy/4a4ffc4ebd795928ca63e9b1def8079f#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/gist?id=4a4ffc4ebd795928ca63e9b1def8079f&show_owner=false&v=3&theme=default#gh-light-mode-only" alt="nextcloud-firewall" width="49%"/></a>
+
 
 
 ----------------------------------------------------------------------
