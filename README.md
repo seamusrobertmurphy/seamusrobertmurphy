@@ -90,55 +90,6 @@ mapping, household consumption and value chain analysis. Happy coding.
 ### Guides
 
 -   [**LiDAR**](https://rpubs.com/seamusmurphy/gov_sk_tree_height_variability)
-    tree height index calculated from tree top detection for mapping variance in 
-    canopy structure to support cruising operations (*2023-10-15*).
-
--   [**LiDAR**](https://seamusrobertmurphy.quarto.pub/lidar-forestry/)
-    forestry toolkit for steos in processing, estimation and visualization
-    of forest biomass and structure from Airborne LiDAR Data (*2021-11-09*).
-
--   [**CFFDRS**](https://seamusrobertmurphy.quarto.pub/cffdrs/) 
-    Canadian Forest Fire Danger Rating System guide incl. fuel
-    typing, climate mapping, fire weather and burn indexing using
-    updated methods of the CFFDRS V2.0 (*2022-02-24*).
-
--   [**IPCC**](https://seamusrobertmurphy.quarto.pub/ipcc-fire-emissions)
-    Tier 1 Forest Fire Emissions guide using Earth Engine API in
-    an R environment, incl. fuel stratification, emission factor calulation (Eq.
-    2.27), and uncertainty propagation (*2025-11-06*).
-    
--   [**REDD+**](https://training-resource.github.io/uncertainty/)
-    training in uncertainty statistics for jurisdictional programs 
-    incl. allometry, emission factors, activity data, and error
-    propagation following IPCC 2019 guidelines and ART-TREES Standard V2.0 (*2026-01-09*).
-
--   [**VM0048**](https://seamusrobertmurphy.quarto.pub/vm0048/)
-    guide to Verra’s consolidated methodology for jurisdictional REDD+ programs, 
-    incl. emissions baseline, leakage area, risk mapping and credit distribution (*2025-01-04*).
-
--   [**VM0010**](https://seamusrobertmurphy.github.io/VM0010-starter-template/)
-    template for Verra's Improved Forest Management projects incl. 
-    logging operations, extaction and haulage (*2024-11-04*).
-
--   [**ART-TREES**](https://seamusrobertmurphy.github.io/monte-carlo-trees/)
-    Monte Carlo tools for resampling emission factors and activity data under 
-    ART-TREES Standard V2.0 (*2024-12-19*).
-
--   [**ART-TREES**](https://seamusrobertmurphy.quarto.pub/allometry-validation)
-    allometry vallidation of generalized and specific equations, including 
-    calibration and bias correction methods for model optimization (*2025-02-16*).
-
--   [**Mapping**](https://seamusrobertmurphy.quarto.pub/map-templates/)
-    templates for standardized site maps, including terrain, topography, 
-    hydrography, climate, and demography (*2024-12-04*).
-
--   [**GeoODK**](https://eu.kobotoolbox.org/#/forms/ajw7YvwXFgCgVaaAiz9Xrm/data/map)
-    template for open-source field surveys written in XForm with geospatial 
-    quality control deployed to mobiles and compiled in ODK platform  (*2018-02-05*)
-
-----------------------------------------------------------------------
-
--   [**LiDAR**](https://rpubs.com/seamusmurphy/gov_sk_tree_height_variability)
     tree height index from detected tree tops, mapping canopy variation to guide cruising (*2023-10-15*).
 
 -   [**LiDAR**](https://seamusrobertmurphy.quarto.pub/lidar-forestry/)
@@ -170,3 +121,6 @@ mapping, household consumption and value chain analysis. Happy coding.
 
 -   [**GeoODK**](https://eu.kobotoolbox.org/#/forms/ajw7YvwXFgCgVaaAiz9Xrm/data/map)
     XForm field survey templates with geospatial quality checks, deployed to phones through ODK (*2018-02-05*).
+
+----------------------------------------------------------------------
+
