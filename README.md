@@ -124,32 +124,32 @@ mapping, household consumption and value chain analysis. Happy coding.
 
 ----------------------------------------------------------------------
 
-##### 1. Featured map
+##### Map tiles
 
-<a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map"><img src="https://raw.githubusercontent.com/seamusrobertmurphy/spruce-beetle-susceptibility-map/main/03.outputs/figures/earth-engine-app.png" alt="Spruce beetle susceptibility map of Alaska, Earth Engine app" width="100%"/></a>
-
-<a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map"><img src="https://img.shields.io/badge/Open_app-Earth_Engine-1a73e8?logo=googleearth&logoColor=white" alt="Open app"/></a> <a href="https://code.earthengine.google.com/?scriptPath=users/MurphyS/sbsa:sbsa-mapping"><img src="https://img.shields.io/badge/Code_Editor-script-34a853?logo=google&logoColor=white" alt="Code Editor script"/></a> <a href="https://github.com/seamusrobertmurphy/spruce-beetle-susceptibility-map"><img src="https://img.shields.io/badge/Repository-manuscript-24292f?logo=github" alt="Repository"/></a>
-
-----------------------------------------------------------------------
-
-##### 3. Map tile
-
-<a href="https://github.com/seamusrobertmurphy/spruce-beetle-susceptibility-map#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=spruce-beetle-susceptibility-map&description_lines_count=3&v=2&theme=dark#gh-dark-mode-only" alt="spruce-beetle-susceptibility-map" width="49%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/spruce-beetle-susceptibility-map#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=spruce-beetle-susceptibility-map&description_lines_count=3&v=2&theme=default#gh-light-mode-only" alt="spruce-beetle-susceptibility-map" width="49%" align="top"/></a>
-<a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map"><img src="cards/sbsa-tile.svg" alt="Spruce beetle susceptibility map, Earth Engine app" width="49%" align="top"/></a>
+<a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map"><img src="cards/tile-sbsa.svg" alt="Spruce beetle map" width="49%" align="top"/></a>
+<a href="https://seamusrobertmurphy.quarto.pub/lidar-forestry/"><img src="cards/tile-lidar.svg" alt="LiDAR forestry" width="49%" align="top"/></a>
+<a href="https://github.com/seamusrobertmurphy/beetle-topography-and-wind-study"><img src="cards/tile-topo.svg" alt="Pine beetle and wind" width="49%" align="top"/></a>
+<a href="https://seamusrobertmurphy.quarto.pub/ipcc-fire-emissions/"><img src="cards/tile-ipcc.svg" alt="IPCC fire emissions" width="49%" align="top"/></a>
+<a href="https://github.com/seamusrobertmurphy/deforisk-congo"><img src="cards/tile-congo.svg" alt="Congo deforestation" width="49%" align="top"/></a>
+<a href="https://github.com/seamusrobertmurphy/canada-emissions-disaggregated"><img src="cards/tile-canada.svg" alt="Canada forest emissions" width="49%" align="top"/></a>
 
 ----------------------------------------------------------------------
 
-##### 4. Gallery row
+##### Custom cards
+
+<a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map"><img src="cards/card-sbsa-dark.svg#gh-dark-mode-only" alt="Spruce beetle map, Earth Engine app" width="49%" align="top"/></a><a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map"><img src="cards/card-sbsa-light.svg#gh-light-mode-only" alt="Spruce beetle map, Earth Engine app" width="49%" align="top"/></a>
+<a href="https://seamusrobertmurphy.quarto.pub/lidar-forestry/"><img src="cards/card-lidar-dark.svg#gh-dark-mode-only" alt="LiDAR forestry, Quarto book" width="49%" align="top"/></a><a href="https://seamusrobertmurphy.quarto.pub/lidar-forestry/"><img src="cards/card-lidar-light.svg#gh-light-mode-only" alt="LiDAR forestry, Quarto book" width="49%" align="top"/></a>
+<a href="https://github.com/seamusrobertmurphy/beetle-topography-and-wind-study"><img src="cards/card-topo-dark.svg#gh-dark-mode-only" alt="Pine beetle and wind, GitHub repo" width="49%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/beetle-topography-and-wind-study"><img src="cards/card-topo-light.svg#gh-light-mode-only" alt="Pine beetle and wind, GitHub repo" width="49%" align="top"/></a>
+<a href="https://seamusrobertmurphy.quarto.pub/ipcc-fire-emissions/"><img src="cards/card-ipcc-dark.svg#gh-dark-mode-only" alt="IPCC fire emissions, Quarto book" width="49%" align="top"/></a><a href="https://seamusrobertmurphy.quarto.pub/ipcc-fire-emissions/"><img src="cards/card-ipcc-light.svg#gh-light-mode-only" alt="IPCC fire emissions, Quarto book" width="49%" align="top"/></a>
+<a href="https://github.com/seamusrobertmurphy/deforisk-congo"><img src="cards/card-congo-dark.svg#gh-dark-mode-only" alt="Congo deforestation, GitHub repo" width="49%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/deforisk-congo"><img src="cards/card-congo-light.svg#gh-light-mode-only" alt="Congo deforestation, GitHub repo" width="49%" align="top"/></a>
+<a href="https://github.com/seamusrobertmurphy/canada-emissions-disaggregated"><img src="cards/card-canada-dark.svg#gh-dark-mode-only" alt="Canada forest emissions, GitHub repo" width="49%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/canada-emissions-disaggregated"><img src="cards/card-canada-light.svg#gh-light-mode-only" alt="Canada forest emissions, GitHub repo" width="49%" align="top"/></a>
+
+----------------------------------------------------------------------
+
+##### Gallery
 
 <a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map"><img src="cards/gallery-sbsa-dark.svg#gh-dark-mode-only" alt="Spruce beetle susceptibility" width="32%" align="top"/></a><a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map"><img src="cards/gallery-sbsa-light.svg#gh-light-mode-only" alt="Spruce beetle susceptibility" width="32%" align="top"/></a>
 <a href="https://github.com/seamusrobertmurphy/lidar-forestry"><img src="cards/gallery-lidar-dark.svg#gh-dark-mode-only" alt="LiDAR forestry" width="32%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/lidar-forestry"><img src="cards/gallery-lidar-light.svg#gh-light-mode-only" alt="LiDAR forestry" width="32%" align="top"/></a>
 <a href="https://github.com/seamusrobertmurphy/beetle-topography-and-wind-study"><img src="cards/gallery-topo-dark.svg#gh-dark-mode-only" alt="Beetle topography and wind" width="32%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/beetle-topography-and-wind-study"><img src="cards/gallery-topo-light.svg#gh-light-mode-only" alt="Beetle topography and wind" width="32%" align="top"/></a>
-
-----------------------------------------------------------------------
-
-##### 5. Custom card
-
-<a href="https://github.com/seamusrobertmurphy/beetle-topography-and-wind-study#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=beetle-topography-and-wind-study&description_lines_count=3&v=2&theme=dark#gh-dark-mode-only" alt="beetle-topography-and-wind-study" width="49%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/beetle-topography-and-wind-study#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=beetle-topography-and-wind-study&description_lines_count=3&v=2&theme=default#gh-light-mode-only" alt="beetle-topography-and-wind-study" width="49%" align="top"/></a>
-<a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map"><img src="cards/sbsa-card-dark.svg#gh-dark-mode-only" alt="Spruce beetle map, Earth Engine app" width="49%" align="top"/></a><a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map"><img src="cards/sbsa-card-light.svg#gh-light-mode-only" alt="Spruce beetle map, Earth Engine app" width="49%" align="top"/></a>
 
 ----------------------------------------------------------------------
