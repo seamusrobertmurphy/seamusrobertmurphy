@@ -116,10 +116,10 @@ mapping, household consumption and value chain analysis. Happy coding.
 -   [**ART-TREES**](https://seamusrobertmurphy.quarto.pub/allometry-validation)
     allometry validation of generalized and specific equations, with calibration and bias correction (*2025-02-16*).
 
--   [**Mapping**](https://seamusrobertmurphy.quarto.pub/map-templates/)
+[**Mapping**](https://seamusrobertmurphy.quarto.pub/map-templates/)
     templates for standard site maps of terrain, topography, hydrography, climate and demography (*2024-12-04*).
 
--   [**GeoODK**](https://eu.kobotoolbox.org/#/forms/ajw7YvwXFgCgVaaAiz9Xrm/data/map)
+[**GeoODK**](https://eu.kobotoolbox.org/#/forms/ajw7YvwXFgCgVaaAiz9Xrm/data/map)
     XForm field survey templates with geospatial quality checks, deployed to phones through ODK (*2018-02-05*).
 
 ----------------------------------------------------------------------
