@@ -121,8 +121,8 @@ mapping, household consumption and value chain analysis. Happy coding.
     logging operations, extaction and haulage (*2024-11-04*).
 
 -   [**ART-TREES**](https://seamusrobertmurphy.github.io/monte-carlo-trees/)
-    Monte Carlo tools for resampling emission factors and activity data  
-    under ART-TREES Standard V2.0 (*2024-12-19*).
+    Monte Carlo tools for resampling emission factors and activity data under 
+    ART-TREES Standard V2.0 (*2024-12-19*).
 
 -   [**ART-TREES**](https://seamusrobertmurphy.quarto.pub/allometry-validation)
     allometry vallidation of generalized and specific equations, including 
