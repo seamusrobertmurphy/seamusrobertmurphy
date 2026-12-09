@@ -151,13 +151,13 @@ mapping, household consumption and value chain analysis. Happy coding.
     Tier 1 fire emissions, emission factors and uncertainty, using Earth Engine in R (*2025-11-06*).
 
 -   [**REDD+**](https://training-resource.github.io/uncertainty/)
-    uncertainty training for jurisdictional programs, from allometry to error propagation, under ART-TREES V2.0 (*2026-01-09*).
+    uncertainty statistics, from allometry to error propagation, under ART-TREES V2.0 (*2026-01-09*).
 
 -   [**VM0048**](https://seamusrobertmurphy.quarto.pub/vm0048/)
-    guide to Verra's REDD+ methodology, covering baseline, leakage, risk maps and credit distribution (*2025-01-04*).
+    guide to Verra's consolidated methodology, incl. baseline, leakage, & risk maps (*2025-01-04*).
 
 -   [**VM0010**](https://seamusrobertmurphy.github.io/VM0010-starter-template/)
-    template for Verra's Improved Forest Management projects, covering logging, extraction and haulage (*2024-11-04*).
+    template for Verra's IFM projects, incl. logging, extraction and haulage (*2024-11-04*).
 
 -   [**ART-TREES**](https://seamusrobertmurphy.github.io/monte-carlo-trees/)
     Monte Carlo resampling of emission factors and activity data under ART-TREES V2.0 (*2024-12-19*).
