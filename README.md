@@ -138,3 +138,35 @@ mapping, household consumption and value chain analysis. Happy coding.
 
 ----------------------------------------------------------------------
 
+-   [**LiDAR**](https://rpubs.com/seamusmurphy/gov_sk_tree_height_variability)
+    tree height index from detected tree tops, mapping canopy variation to guide cruising (*2023-10-15*).
+
+-   [**LiDAR**](https://seamusrobertmurphy.quarto.pub/lidar-forestry/)
+    toolkit for processing airborne LiDAR and mapping forest biomass and structure (*2021-11-09*).
+
+-   [**CFFDRS**](https://seamusrobertmurphy.quarto.pub/cffdrs/)
+    Canadian fire danger guide to fuel typing, fire weather and burn indices, V2.0 (*2022-02-24*).
+
+-   [**IPCC**](https://seamusrobertmurphy.quarto.pub/ipcc-fire-emissions)
+    Tier 1 fire emissions, emission factors and uncertainty, using Earth Engine in R (*2025-11-06*).
+
+-   [**REDD+**](https://training-resource.github.io/uncertainty/)
+    uncertainty training for jurisdictional programs, from allometry to error propagation, under ART-TREES V2.0 (*2026-01-09*).
+
+-   [**VM0048**](https://seamusrobertmurphy.quarto.pub/vm0048/)
+    guide to Verra's REDD+ methodology, covering baseline, leakage, risk maps and credit distribution (*2025-01-04*).
+
+-   [**VM0010**](https://seamusrobertmurphy.github.io/VM0010-starter-template/)
+    template for Verra's Improved Forest Management projects, covering logging, extraction and haulage (*2024-11-04*).
+
+-   [**ART-TREES**](https://seamusrobertmurphy.github.io/monte-carlo-trees/)
+    Monte Carlo resampling of emission factors and activity data under ART-TREES V2.0 (*2024-12-19*).
+
+-   [**ART-TREES**](https://seamusrobertmurphy.quarto.pub/allometry-validation)
+    allometry validation of generalized and specific equations, with calibration and bias correction (*2025-02-16*).
+
+-   [**Mapping**](https://seamusrobertmurphy.quarto.pub/map-templates/)
+    templates for standard site maps of terrain, topography, hydrography, climate and demography (*2024-12-04*).
+
+-   [**GeoODK**](https://eu.kobotoolbox.org/#/forms/ajw7YvwXFgCgVaaAiz9Xrm/data/map)
+    XForm field survey templates with geospatial quality checks, deployed to phones through ODK (*2018-02-05*).
