@@ -21,6 +21,9 @@ mapping, household consumption and value chain analysis. Happy coding.
 <a href="https://github.com/seamusrobertmurphy/swing-trader#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=swing-trader&description_lines_count=3&v=3&theme=dark#gh-dark-mode-only" alt="swing-trader" width="49%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/swing-trader#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=swing-trader&description_lines_count=3&v=3&theme=default#gh-light-mode-only" alt="swing-trader" width="49%" align="top"/></a>
 <a href="https://gist.github.com/seamusrobertmurphy/0fb707e830493e5f9373eb8ec0978587#gh-dark-mode-only"><img src="cards/lwgeom-dark.svg#gh-dark-mode-only" alt="lwgeom-geodata-standard" width="49%" align="top"/></a><a href="https://gist.github.com/seamusrobertmurphy/0fb707e830493e5f9373eb8ec0978587#gh-light-mode-only"><img src="cards/lwgeom-light.svg#gh-light-mode-only" alt="lwgeom-geodata-standard" width="49%" align="top"/></a>
 
+<a href="https://github.com/seamusrobertmurphy/lidar-forestry#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=lidar-forestry&description_lines_count=3&v=1&theme=dark#gh-dark-mode-only" alt="lidar-forestry" width="49%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/lidar-forestry#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/pin?username=seamusrobertmurphy&repo=lidar-forestry&description_lines_count=3&v=1&theme=default#gh-light-mode-only" alt="lidar-forestry" width="49%" align="top"/></a>
+<a href="https://gist.github.com/seamusrobertmurphy/8d370d3f59d1ad83619ae05c8f57ddab#gh-dark-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/gist?id=8d370d3f59d1ad83619ae05c8f57ddab&v=1&theme=dark#gh-dark-mode-only" alt="rgee-setup" width="49%" align="top"/></a><a href="https://gist.github.com/seamusrobertmurphy/8d370d3f59d1ad83619ae05c8f57ddab#gh-light-mode-only"><img src="https://github-readme-stats-fast.vercel.app/api/gist?id=8d370d3f59d1ad83619ae05c8f57ddab&v=1&theme=default#gh-light-mode-only" alt="rgee-setup" width="49%" align="top"/></a>
+
 ----------------------------------------------------------------------
 
 ##### Tools & Languages
@@ -87,51 +90,51 @@ mapping, household consumption and value chain analysis. Happy coding.
 ### Guides
 
 -   [**LiDAR**](https://rpubs.com/seamusmurphy/gov_sk_tree_height_variability)
-    Tree Height Index calculated from tree top detection for mapping variance in 
+    tree height index calculated from tree top detection for mapping variance in 
     canopy structure to support cruising operations (*2023-10-15*).
 
 -   [**LiDAR**](https://seamusrobertmurphy.quarto.pub/lidar-forestry/)
-    Forestry Toolkit for steos in processing, estimation and visualization
+    forestry toolkit for steos in processing, estimation and visualization
     of forest biomass and structure from Airborne LiDAR Data (*2021-11-09*).
 
--   [**FIRE-CFFDRS**](https://seamusrobertmurphy.quarto.pub/cffdrs/)
+-   [**CFFDRS**](https://seamusrobertmurphy.quarto.pub/cffdrs/) 
     Canadian Forest Fire Danger Rating System guide incl. fuel
     typing, climate mapping, fire weather and burn indexing using
     updated methods of the CFFDRS V2.0 (*2022-02-24*).
 
--   [**FIRE-IPCC**](https://seamusrobertmurphy.quarto.pub/ipcc-fire-emissions)
-    IPCC Tier 1 Forest Fire Emissions guide using Earth Engine API in
+-   [**IPCC**](https://seamusrobertmurphy.quarto.pub/ipcc-fire-emissions)
+    Tier 1 Forest Fire Emissions guide using Earth Engine API in
     an R environment, incl. fuel stratification, emission factor calulation (Eq.
     2.27), and uncertainty propagation (*2025-11-06*).
     
 -   [**REDD+**](https://training-resource.github.io/uncertainty/)
-    Uncertainty Training in uncertainty statistics for jurisdictional programs 
+    training in uncertainty statistics for jurisdictional programs 
     incl. allometry, emission factors, activity data, and error
     propagation following IPCC 2019 guidelines and ART-TREES Standard V2.0 (*2026-01-09*).
 
 -   [**VM0048**](https://seamusrobertmurphy.quarto.pub/vm0048/)
-    Guide to Verra’s consolidated methodology for jurisdictional REDD+ programs, 
+    guide to Verra’s consolidated methodology for jurisdictional REDD+ programs, 
     incl. emissions baseline, leakage area, risk mapping and credit distribution (*2025-01-04*).
 
 -   [**VM0010**](https://seamusrobertmurphy.github.io/VM0010-starter-template/)
-    IFM Template for MRV reporting template for Improved Forest
-    Management projects incl. logging operations, extaction and haulage (*2024-11-04*).
+    template for Verra's Improved Forest Management projects incl. 
+    logging operations, extaction and haulage (*2024-11-04*).
 
 -   [**ART-TREES**](https://seamusrobertmurphy.github.io/monte-carlo-trees/)
     Monte Carlo tools for resampling emission factors and activity data  
     under ART-TREES Standard V2.0 (*2024-12-19*).
 
 -   [**ART-TREES**](https://seamusrobertmurphy.quarto.pub/allometry-validation)
-    Allometry Vallidation of generalized and specific equations, including 
+    allometry vallidation of generalized and specific equations, including 
     calibration and bias correction methods for model optimization (*2025-02-16*).
 
 -   [**Mapping**](https://seamusrobertmurphy.quarto.pub/map-templates/)
-    Templates for standardized maps of site terrain, topography, 
+    templates for standardized site maps, including terrain, topography, 
     hydrography, climate, and demography (*2024-12-04*).
 
 -   [**GeoODK**](https://eu.kobotoolbox.org/#/forms/ajw7YvwXFgCgVaaAiz9Xrm/data/map)
-    Templates for writing, deploying, and analyzing field surveys, written in 
-    XForm incl. quality control rules and schema tips (*2018-02-05*)
+    template for open-source field surveys written in XForm with geospatial 
+    quality control deployed to mobiles and compiled in ODK platform  (*2018-02-05*)
 
 ----------------------------------------------------------------------
 
