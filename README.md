@@ -89,31 +89,31 @@ mapping, household consumption and value chain analysis. Happy coding.
 
 ### Guides
 
--   [**LiDAR**](https://rpubs.com/seamusmurphy/gov_sk_tree_height_variability)
+[**LiDAR**](https://rpubs.com/seamusmurphy/gov_sk_tree_height_variability)
     tree height index from detected tree tops, mapping canopy variation to guide cruising (*2023-10-15*).
 
--   [**LiDAR**](https://seamusrobertmurphy.quarto.pub/lidar-forestry/)
+[**LiDAR**](https://seamusrobertmurphy.quarto.pub/lidar-forestry/)
     toolkit for processing airborne LiDAR and mapping forest biomass and structure (*2021-11-09*).
 
--   [**CFFDRS**](https://seamusrobertmurphy.quarto.pub/cffdrs/)
+[**CFFDRS**](https://seamusrobertmurphy.quarto.pub/cffdrs/)
     Canadian fire danger guide to fuel typing, fire weather and burn indices, V2.0 (*2022-02-24*).
 
--   [**IPCC**](https://seamusrobertmurphy.quarto.pub/ipcc-fire-emissions)
+[**IPCC**](https://seamusrobertmurphy.quarto.pub/ipcc-fire-emissions)
     Tier 1 fire emissions, emission factors and uncertainty, using Earth Engine in R (*2025-11-06*).
 
--   [**REDD+**](https://training-resource.github.io/uncertainty/)
+[**REDD+**](https://training-resource.github.io/uncertainty/)
     uncertainty statistics, from allometry to error propagation, under ART-TREES V2.0 (*2026-01-09*).
 
--   [**VM0048**](https://seamusrobertmurphy.quarto.pub/vm0048/)
+[**VM0048**](https://seamusrobertmurphy.quarto.pub/vm0048/)
     guide to Verra's consolidated methodology, incl. baseline, leakage, & risk maps (*2025-01-04*).
 
--   [**VM0010**](https://seamusrobertmurphy.github.io/VM0010-starter-template/)
+[**VM0010**](https://seamusrobertmurphy.github.io/VM0010-starter-template/)
     template for Verra's IFM projects, incl. logging, extraction and haulage (*2024-11-04*).
 
--   [**ART-TREES**](https://seamusrobertmurphy.github.io/monte-carlo-trees/)
+[**ART-TREES**](https://seamusrobertmurphy.github.io/monte-carlo-trees/)
     Monte Carlo resampling of emission factors and activity data under ART-TREES V2.0 (*2024-12-19*).
 
--   [**ART-TREES**](https://seamusrobertmurphy.quarto.pub/allometry-validation)
+[**ART-TREES**](https://seamusrobertmurphy.quarto.pub/allometry-validation)
     allometry validation of generalized and specific equations, with calibration and bias correction (*2025-02-16*).
 
 [**Mapping**](https://seamusrobertmurphy.quarto.pub/map-templates/)
