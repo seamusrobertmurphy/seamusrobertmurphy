@@ -50,7 +50,7 @@ mapping, household consumption and value chain analysis. Happy coding.
 [<img src="logos/sf.png" alt="Knitr" width="35"/>](https://r-spatial.github.io/sf)
 [<img src="logos/caret.png" width="35"/>](https://topepo.github.io/caret/)
 [<img src="logos/spatstat.png" alt="shiny" width="26"/>](https://spatstat.org)
-[<img src="logos/qgis.png" alt="QGIS" width="35"/>](https://qgis.org/)
+[<img src="logos/qgis.svg" alt="QGIS" width="35"/>](https://qgis.org/)
 [<img src="logos/geocompr.png" alt="geocompr" width="26"/>](https://r.geocompx.org/)
 [<img src="logos/arcgis-pro.svg" alt="ArcGIS Pro" width="35"/>](https://www.esri.com/en-us/arcgis/products/arcgis-pro/)
 [<img src="logos/geetools.png" alt="Sentinel Hub" width="45"/>](https://geetools.readthedocs.io/en/stable/)
