@@ -1,12 +1,12 @@
 .DS_Store
-.Rproj.user
+.Rproj*
 .Rhistory
 .RData
 .Ruserdata
-/seamusrobertmurphy.Rproj
 /ReadMe2
 /README-pilot
 /README-web
+/html*
 #*.html._*
 ._*
 
