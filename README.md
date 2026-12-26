@@ -1,5 +1,5 @@
 <div align="center">
-<h1>Seamus Murphy <a href="https://www.researchgate.net/profile/Seamus-Murphy-2"><img src="https://cdn.iconscout.com/icon/free/png-512/free-researchgate-3772415-3151543.png" width="25" align="middle"/></a> <a href="https://www.linkedin.com/in/seamusrobertmurphy/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="25" align="middle"/></a> <a href="https://scholar.google.com/citations?hl=en&user=jDGq9I4AAAAJ"><img src="https://cdn.worldvectorlogo.com/logos/google-scholar.svg" width="25" align="middle"/></a></h1>
+<h1>Seamus Murphy <a href="https://www.researchgate.net/profile/Seamus-Murphy-2"><img src="logos/researchgate.png" width="25" align="middle"/></a> <a href="https://www.linkedin.com/in/seamusrobertmurphy/"><img src="logos/linkedin.svg" width="25" align="middle"/></a> <a href="https://scholar.google.com/citations?hl=en&user=jDGq9I4AAAAJ"><img src="logos/google-scholar.svg" width="25" align="middle"/></a></h1>
 </div>
 
 ----------------------------------------------------------------------
@@ -12,14 +12,14 @@ mapping, household consumption and value chain analysis. Happy coding.
 
 ##### Pinned
 
-<a href="https://seamusrobertmurphy.github.io/disturbance-rust/#gh-dark-mode-only"><img src="cards/card-disturbance-dark-efdbd609.svg#gh-dark-mode-only" alt="Disturbance checker, Web app" width="49%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/disturbance-rust/#gh-light-mode-only"><img src="cards/card-disturbance-light-8772931b.svg#gh-light-mode-only" alt="Disturbance checker, Web app" width="49%" align="top"/></a>
-<a href="https://github.com/seamusrobertmurphy/forest-fire-index-trends#gh-dark-mode-only"><img src="cards/card-fire-dark-a4b71b57.svg#gh-dark-mode-only" alt="Fire weather trends, repo" width="49%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/forest-fire-index-trends#gh-light-mode-only"><img src="cards/card-fire-light-396ce728.svg#gh-light-mode-only" alt="Fire weather trends, repo" width="49%" align="top"/></a>
-<a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map#gh-dark-mode-only"><img src="cards/card-sbsa-dark-6d1895c9.svg#gh-dark-mode-only" alt="Spruce beetle map, Earth Engine app" width="49%" align="top"/></a><a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map#gh-light-mode-only"><img src="cards/card-sbsa-light-fca04ca9.svg#gh-light-mode-only" alt="Spruce beetle map, Earth Engine app" width="49%" align="top"/></a>
-<a href="https://seamusrobertmurphy.github.io/swing-trader/#gh-dark-mode-only"><img src="cards/card-swing-dark-55d56250.svg#gh-dark-mode-only" alt="Swing trader, Web app" width="49%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/swing-trader/#gh-light-mode-only"><img src="cards/card-swing-light-f6edd716.svg#gh-light-mode-only" alt="Swing trader, Web app" width="49%" align="top"/></a>
-<a href="https://seamusrobertmurphy.github.io/lidar-forestry/#gh-dark-mode-only"><img src="cards/card-lidar-dark-45f4072e.svg#gh-dark-mode-only" alt="LiDAR forestry, ebook" width="49%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/lidar-forestry/#gh-light-mode-only"><img src="cards/card-lidar-light-2b981224.svg#gh-light-mode-only" alt="LiDAR forestry, ebook" width="49%" align="top"/></a>
-<a href="https://seamusrobertmurphy.github.io/ipcc-wildfire-emissions/#gh-dark-mode-only"><img src="cards/card-ipcc-dark-2316cf95.svg#gh-dark-mode-only" alt="IPCC fire emissions, ebook" width="49%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/ipcc-wildfire-emissions/#gh-light-mode-only"><img src="cards/card-ipcc-light-d34b3188.svg#gh-light-mode-only" alt="IPCC fire emissions, ebook" width="49%" align="top"/></a>
-<a href="https://gist.github.com/seamusrobertmurphy/0fb707e830493e5f9373eb8ec0978587#gh-dark-mode-only"><img src="cards/gist-lwgeom-dark-c032f828.svg#gh-dark-mode-only" alt="lwgeom.md, gist" width="49%" align="top"/></a><a href="https://gist.github.com/seamusrobertmurphy/0fb707e830493e5f9373eb8ec0978587#gh-light-mode-only"><img src="cards/gist-lwgeom-light-f515b097.svg#gh-light-mode-only" alt="lwgeom.md, gist" width="49%" align="top"/></a>
-<a href="https://gist.github.com/seamusrobertmurphy/8d370d3f59d1ad83619ae05c8f57ddab#gh-dark-mode-only"><img src="cards/gist-rgee-dark-0ae3c51d.svg#gh-dark-mode-only" alt="rgee-setup.md, gist" width="49%" align="top"/></a><a href="https://gist.github.com/seamusrobertmurphy/8d370d3f59d1ad83619ae05c8f57ddab#gh-light-mode-only"><img src="cards/gist-rgee-light-9df757a1.svg#gh-light-mode-only" alt="rgee-setup.md, gist" width="49%" align="top"/></a>
+<a href="https://seamusrobertmurphy.github.io/disturbance-rust/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/card-disturbance-dark-efdbd609.svg"><img src="cards/card-disturbance-light-8772931b.svg" alt="Disturbance checker, Web app" width="49%" align="top"/></picture></a>
+<a href="https://github.com/seamusrobertmurphy/forest-fire-index-trends"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/card-fire-dark-a4b71b57.svg"><img src="cards/card-fire-light-396ce728.svg" alt="Fire weather trends, repo" width="49%" align="top"/></picture></a>
+<a href="https://srmurphy.projects.earthengine.app/view/spruce-beetle-susceptibility-map"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/card-sbsa-dark-6d1895c9.svg"><img src="cards/card-sbsa-light-fca04ca9.svg" alt="Spruce beetle map, Earth Engine app" width="49%" align="top"/></picture></a>
+<a href="https://seamusrobertmurphy.github.io/swing-trader/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/card-swing-dark-55d56250.svg"><img src="cards/card-swing-light-f6edd716.svg" alt="Swing trader, Web app" width="49%" align="top"/></picture></a>
+<a href="https://seamusrobertmurphy.github.io/lidar-forestry/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/card-lidar-dark-45f4072e.svg"><img src="cards/card-lidar-light-2b981224.svg" alt="LiDAR forestry, ebook" width="49%" align="top"/></picture></a>
+<a href="https://seamusrobertmurphy.github.io/ipcc-wildfire-emissions/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/card-ipcc-dark-2316cf95.svg"><img src="cards/card-ipcc-light-d34b3188.svg" alt="IPCC fire emissions, ebook" width="49%" align="top"/></picture></a>
+<a href="https://gist.github.com/seamusrobertmurphy/0fb707e830493e5f9373eb8ec0978587"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gist-lwgeom-dark-c032f828.svg"><img src="cards/gist-lwgeom-light-f515b097.svg" alt="lwgeom.md, gist" width="49%" align="top"/></picture></a>
+<a href="https://gist.github.com/seamusrobertmurphy/8d370d3f59d1ad83619ae05c8f57ddab"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gist-rgee-dark-0ae3c51d.svg"><img src="cards/gist-rgee-light-9df757a1.svg" alt="rgee-setup.md, gist" width="49%" align="top"/></picture></a>
 
 ----------------------------------------------------------------------
 
@@ -27,81 +27,81 @@ mapping, household consumption and value chain analysis. Happy coding.
 
 <div align="left">
 
-[<img src="https://user-images.githubusercontent.com/25181517/186884153-99edc188-e4aa-4c84-91b0-e2df260ebc33.png" alt="ubuntu" width="35"/>](https://www.releases.ubuntu.com/)
-[<img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="35"/>](https://www.gnu.org/software/bash/)
-[<img src="https://geomoer.github.io/moer-base-r/assets/images/unit_images/u01/grid.png" alt="rstudio" width="53"/>](https://posit.co)
-[<img src="https://cdn.iconscout.com/icon/free/png-512/r-5-283170.png" alt="R" width="30" height="35"/>](https://cran.r-project.org)
-[<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" alt="vscode" width="35"/>](https://code.visualstudio.com/)
-[<img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="35"/>](https://heroku.com)
-[<img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="35"/>](https://www.sqlite.org/)
-[<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="35" width="35"/>](#0)
-[<img src="https://raw.githubusercontent.com/rstudio/hex-stickers/main/PNG/knitr.png" alt="Knitr" width="30" height="35"/>](#0)
-[<img src="https://avatars.githubusercontent.com/u/67437475?s=200&amp;v=4" alt="quarto" width="35"/><img src="https://raw.githubusercontent.com/rstudio/hex-stickers/main/PNG/shiny.png" alt="shiny" width="30" height="35"/>](#0)
-[<img src="https://www.python.org/static/community_logos/python-logo.png" alt="Python" width="35"/>](#0)
-[<img src="https://www.postgresql.org/media/img/about/press/elephant.png" alt="PostgreSQL" width="35"/>](#0)
-[<img src="https://www.vectorlogo.zone/logos/jupyter/jupyter-icon.svg" alt="Jupyter" width="35"/>](#0)
-[<img src="https://www.svgrepo.com/show/510065/markdown.svg" alt="Markdown" width="35"/>](#0)
-[<img src="https://saga-gis.sourceforge.io/_images/logo_saga.png" width="35"/>](https://saga-gis.sourceforge.io)
-[<img src="https://open-eo.github.io/openeo-r-client/reference/figures/logo.png" width="36"/>](https://open-eo.github.io)
-[<img src="https://www.esri.com/content/dam/esrisites/en-us/common/icons/product-logos/arcgis-platform-220.png" width="35"/>](https://www.esriuk.com/en-gb/arcgis/products/arcgis-online/overview)
-[<img src="https://eos-gnss.com/wp-content/uploads/2021/04/ArcGIS-Field-Maps-Android.png" width="36"/>](https://www.esri.com/)
-[<img src="https://avatars.githubusercontent.com/u/3733688?s=200&amp;v=4" width="35"/>](https://geoodk.com)
-[<img src="https://docs.getodk.org/_static/odk-logo.svg" width="64"/>](http://odk.org/)
-[<img src="https://r-spatial.github.io/sf/logo.png" alt="Knitr" width="35"/>](https://r-spatial.github.io/sf)
-[<img src="https://cdn0.iconfinder.com/data/icons/fruit-and-vegetables-11/64/VEGETABLES_4-05-512.png" width="35"/>](https://topepo.github.io/caret/)
-[<img src="https://images.routledge.com/common/jackets/crclarge/978148221/9781482210200.jpg" alt="shiny" width="26"/>](https://spatstat.org)
-[<img src="https://avatars.githubusercontent.com/u/476009?s=200&amp;v=4" alt="QGIS" width="35"/>](https://qgis.org/)
-[<img src="https://raw.githubusercontent.com/geocompx/geocompr/main/images/cover.png" alt="geocompr" width="26"/>](https://r.geocompx.org/)
-[<img src="https://cdn.arcgis.com/sharing/rest/content/items/f555c7ac365b4e3287a77c75e410b827/resources/4iL1qzHBpmppt_jg95PO9.svg" alt="ArcGIS Pro" width="35"/>](https://www.esri.com/en-us/arcgis/products/arcgis-pro/)
-[<img src="https://geetools.readthedocs.io/en/stable/_images/logo.png" alt="Sentinel Hub" width="45"/>](https://geetools.readthedocs.io/en/stable/)
-[<img src="https://raw.githubusercontent.com/davemlz/davemlz/main/eemont.png" alt="eemont" width="35"/>](https://eemont.readthedocs.io/)
-[<img src="https://book.geemap.org/_static/logo.png" alt="awesome-ee" width="35"/>](https://book.geemap.org/)
-[<img src="https://user-images.githubusercontent.com/6677629/193518988-956b9571-169d-4a79-89a8-d347d46c1af7.png" alt="GEE Catalog" width="35"/>](https://developers.google.com/earth-engine/datasets/)
-[<img src="https://images.icon-icons.com/1508/PNG/512/googleearth-engine_104576.png" alt="Code Editor" width="35"/>](https://code.earthengine.google.com/)
-[<img src="https://raw.githubusercontent.com/docker-library/docs/c350af05d3fac7b5c3f6327ac82fe4d990d8729c/docker/logo.png" alt="Docker" width="45"/>](https://www.docker.com/)
-[<img src="https://raw.githubusercontent.com/davemlz/davemlz/main/spectral.png" alt="spectral" width="35"/>](https://github.com/davemlz/spectral)
-[<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUwIxPM4L3q_9FAJgsKa1626sEiYbvMUMgiw&amp;s" alt="Code Editor" width="35"/>](https://step.esa.int/main/download/snap-download/)
-[<img src="https://avatars.githubusercontent.com/u/1058467?s=48&amp;v=4" width="35"/>](https://gdal.org/)
-[<img src="https://avatars.githubusercontent.com/u/9302722?s=200&amp;v=4" width="35"/>](https://github.com/LAStools/LAStools)
-[<img src="https://rapidlasso.de/wp-content/uploads/2023/03/Logo-Rapidlasso.svg" width="35"/>](https://rapidlasso.de)
-[<img src="https://raw.githubusercontent.com/Jean-Romain/lidR/master/man/figures/logo200x231.png" alt="git" width="30" height="35"/>](https://github.com/r-lidar/lidR)
-[<img src="https://avatars.githubusercontent.com/u/16205719?s=48&amp;v=4" alt="git" width="35"/>](https://github.com/EarthBigData/openSAR)
-[<img src="https://stacspec.org/public/images-original/STAC-01.png" width="49"/>](https://stacspec.org)
-[<img src="https://raw.githubusercontent.com/rspatial/terra/master/man/figures/logo.png" width="31"/>](https://github.com/rspatial/terra)
-[<img src="https://avatars.githubusercontent.com/u/12664233?s=48&amp;v=4" height="35"/>](https://github.com/e-sensing/sitsbook)
-[<img src="https://gdalcubes.github.io/source/gdalcubes_logo_mini.png" alt="quarto" width="35"/>](https://gdalcubes.github.io)
-[<img src="https://avatars.githubusercontent.com/u/25086656?s=200&amp;v=4" alt="stars" width="31"/>](https://r-spatial.github.io/stars/)
-[<img src="https://docs.ropensci.org/MODIStsp/reference/figures/logo.png" alt="MODIStsp" width="35"/>](https://docs.ropensci.org/MODIStsp/)
-[<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZm0v57LQpWatejX7MaPOBnsH_9Nq4UXLUWbKCC4enZg&amp;s" alt="PostGIS" width="35"/>](https://postgis.net/)
-[<img src="https://grass.osgeo.org/images/logos/grass-logo/grass-green.svg" alt="GRASS GIS" width="35"/>](https://grass.osgeo.org/)
-[<img src="https://avatars.githubusercontent.com/u/47602533?s=200&amp;v=4" alt="rasterio" width="35"/>](https://rasterio.readthedocs.io/)
-[<img src="https://geopandas.org/en/v0.14.3/_images/geopandas_icon.png" alt="geopandas" width="45"/>](https://geopandas.org/)
-[<img src="https://avatars.githubusercontent.com/u/1212750?s=200&amp;v=4" alt="OPENFORIS" width="45"/>](https://github.com/openforis)
-[<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO2BBECcflpS7-hU8o8kBVWnmJPA0rmjmIa3rOjaq6OBT3J2YnyB_1X2U&amp;s" alt="SEPAL" width="45"/>](https://sepal.io/)
-[<img src="https://www.openforis.org/wp-content/uploads/2025/10/OpenForis-collect-small-Logo.svg" alt="Collect Earth" width="35"/>](https://collect.earth/)
-[<img src="https://sentinels.copernicus.eu/image/layout_set_logo?img_id=5289281&amp;t=1612791925177" alt="Sentinel" width="35"/>](https://sentinels.copernicus.eu/)
+[<img src="logos/ubuntu.png" alt="ubuntu" width="35"/>](https://www.releases.ubuntu.com/)
+[<img src="logos/bash.svg" alt="bash" width="35"/>](https://www.gnu.org/software/bash/)
+[<img src="logos/rstudio.png" alt="rstudio" width="53"/>](https://posit.co)
+[<img src="logos/r.png" alt="R" width="30" height="35"/>](https://cran.r-project.org)
+[<img src="logos/vscode.png" alt="vscode" width="35"/>](https://code.visualstudio.com/)
+[<img src="logos/heroku.svg" alt="heroku" width="35"/>](https://heroku.com)
+[<img src="logos/sqlite.svg" alt="sqlite" width="35"/>](https://www.sqlite.org/)
+[<img src="logos/git.svg" alt="35" width="35"/>](#0)
+[<img src="logos/knitr.png" alt="Knitr" width="30" height="35"/>](#0)
+[<img src="logos/quarto.png" alt="quarto" width="35"/><img src="logos/shiny.png" alt="shiny" width="30" height="35"/>](#0)
+[<img src="logos/python.png" alt="Python" width="35"/>](#0)
+[<img src="logos/postgresql.png" alt="PostgreSQL" width="35"/>](#0)
+[<img src="logos/jupyter.svg" alt="Jupyter" width="35"/>](#0)
+[<img src="logos/markdown.svg" alt="Markdown" width="35"/>](#0)
+[<img src="logos/saga.png" width="35"/>](https://saga-gis.sourceforge.io)
+[<img src="logos/openeo.png" width="36"/>](https://open-eo.github.io)
+[<img src="logos/arcgis-online.png" width="35"/>](https://www.esriuk.com/en-gb/arcgis/products/arcgis-online/overview)
+[<img src="logos/arcgis-field-maps.png" width="36"/>](https://www.esri.com/)
+[<img src="logos/geoodk.png" width="35"/>](https://geoodk.com)
+[<img src="logos/odk.svg" width="64"/>](http://odk.org/)
+[<img src="logos/sf.png" alt="Knitr" width="35"/>](https://r-spatial.github.io/sf)
+[<img src="logos/caret.png" width="35"/>](https://topepo.github.io/caret/)
+[<img src="logos/spatstat.png" alt="shiny" width="26"/>](https://spatstat.org)
+[<img src="logos/qgis.png" alt="QGIS" width="35"/>](https://qgis.org/)
+[<img src="logos/geocompr.png" alt="geocompr" width="26"/>](https://r.geocompx.org/)
+[<img src="logos/arcgis-pro.svg" alt="ArcGIS Pro" width="35"/>](https://www.esri.com/en-us/arcgis/products/arcgis-pro/)
+[<img src="logos/geetools.png" alt="Sentinel Hub" width="45"/>](https://geetools.readthedocs.io/en/stable/)
+[<img src="logos/eemont.png" alt="eemont" width="35"/>](https://eemont.readthedocs.io/)
+[<img src="logos/geemap.png" alt="awesome-ee" width="35"/>](https://book.geemap.org/)
+[<img src="logos/gee-catalog.png" alt="GEE Catalog" width="35"/>](https://developers.google.com/earth-engine/datasets/)
+[<img src="logos/gee-code-editor.png" alt="Code Editor" width="35"/>](https://code.earthengine.google.com/)
+[<img src="logos/docker.png" alt="Docker" width="45"/>](https://www.docker.com/)
+[<img src="logos/spectral.png" alt="spectral" width="35"/>](https://github.com/davemlz/spectral)
+[<img src="logos/snap.png" alt="Code Editor" width="35"/>](https://step.esa.int/main/download/snap-download/)
+[<img src="logos/gdal.png" width="35"/>](https://gdal.org/)
+[<img src="logos/lastools.png" width="35"/>](https://github.com/LAStools/LAStools)
+[<img src="logos/rapidlasso.svg" width="35"/>](https://rapidlasso.de)
+[<img src="logos/lidr.png" alt="git" width="30" height="35"/>](https://github.com/r-lidar/lidR)
+[<img src="logos/opensar.png" alt="git" width="35"/>](https://github.com/EarthBigData/openSAR)
+[<img src="logos/stac.png" width="49"/>](https://stacspec.org)
+[<img src="logos/terra.png" width="31"/>](https://github.com/rspatial/terra)
+[<img src="logos/sits.png" height="35"/>](https://github.com/e-sensing/sitsbook)
+[<img src="logos/gdalcubes.png" alt="quarto" width="35"/>](https://gdalcubes.github.io)
+[<img src="logos/stars.png" alt="stars" width="31"/>](https://r-spatial.github.io/stars/)
+[<img src="logos/modistsp.png" alt="MODIStsp" width="35"/>](https://docs.ropensci.org/MODIStsp/)
+[<img src="logos/postgis.png" alt="PostGIS" width="35"/>](https://postgis.net/)
+[<img src="logos/grass-gis.svg" alt="GRASS GIS" width="35"/>](https://grass.osgeo.org/)
+[<img src="logos/rasterio.png" alt="rasterio" width="35"/>](https://rasterio.readthedocs.io/)
+[<img src="logos/geopandas.png" alt="geopandas" width="45"/>](https://geopandas.org/)
+[<img src="logos/openforis.png" alt="OPENFORIS" width="45"/>](https://github.com/openforis)
+[<img src="logos/sepal.png" alt="SEPAL" width="45"/>](https://sepal.io/)
+[<img src="logos/collect-earth.svg" alt="Collect Earth" width="35"/>](https://collect.earth/)
+[<img src="logos/sentinel.png" alt="Sentinel" width="35"/>](https://sentinels.copernicus.eu/)
 </div>
 
 ----------------------------------------------------------------------
 
 ##### Gallery
 
-<a href="https://seamusrobertmurphy.github.io/gisborne-forest-stocking-density/#gh-dark-mode-only"><img src="cards/gallery-gisborne-dark-853d995c.svg#gh-dark-mode-only" alt="LiDAR tree crowns" width="24%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/gisborne-forest-stocking-density/#gh-light-mode-only"><img src="cards/gallery-gisborne-light-f0186efc.svg#gh-light-mode-only" alt="LiDAR tree crowns" width="24%" align="top"/></a>
-<a href="https://seamusrobertmurphy.github.io/la-ronge-variable-tree-heights/#gh-dark-mode-only"><img src="cards/gallery-heights-dark-11153e5a.svg#gh-dark-mode-only" alt="La Ronge tree heights" width="24%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/la-ronge-variable-tree-heights/#gh-light-mode-only"><img src="cards/gallery-heights-light-e61ca868.svg#gh-light-mode-only" alt="La Ronge tree heights" width="24%" align="top"/></a>
-<a href="https://seamusrobertmurphy.github.io/ash-dieback-stem-map/#gh-dark-mode-only"><img src="cards/gallery-ash-dark-9f95445a.svg#gh-dark-mode-only" alt="LiDAR ash dieback" width="24%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/ash-dieback-stem-map/#gh-light-mode-only"><img src="cards/gallery-ash-light-2e0371ec.svg#gh-light-mode-only" alt="LiDAR ash dieback" width="24%" align="top"/></a>
-<a href="https://github.com/seamusrobertmurphy/deforisk-congo#gh-dark-mode-only"><img src="cards/gallery-market-dark-8f79d4b9.svg#gh-dark-mode-only" alt="Congo deforestation" width="24%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/deforisk-congo#gh-light-mode-only"><img src="cards/gallery-market-light-50591306.svg#gh-light-mode-only" alt="Congo deforestation" width="24%" align="top"/></a>
-<a href="https://training-resource.github.io/uncertainty/#gh-dark-mode-only"><img src="cards/gallery-ndvi-dark-04b5c12a.svg#gh-dark-mode-only" alt="REDD+ uncertainty training" width="24%" align="top"/></a><a href="https://training-resource.github.io/uncertainty/#gh-light-mode-only"><img src="cards/gallery-ndvi-light-a95862bb.svg#gh-light-mode-only" alt="REDD+ uncertainty training" width="24%" align="top"/></a>
-<a href="https://seamusrobertmurphy.github.io/wildfire-fuel-mapping-CFFDRS-2.0/#gh-dark-mode-only"><img src="cards/gallery-isi-dark-22a653ab.svg#gh-dark-mode-only" alt="CFFDRS fire danger" width="24%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/wildfire-fuel-mapping-CFFDRS-2.0/#gh-light-mode-only"><img src="cards/gallery-isi-light-67215d8c.svg#gh-light-mode-only" alt="CFFDRS fire danger" width="24%" align="top"/></a>
-<a href="https://github.com/seamusrobertmurphy/darkwoods_seedlings#gh-dark-mode-only"><img src="cards/gallery-seedlings-dark-382e056d.svg#gh-dark-mode-only" alt="Conifer regeneration" width="24%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/darkwoods_seedlings#gh-light-mode-only"><img src="cards/gallery-seedlings-light-30634876.svg#gh-light-mode-only" alt="Conifer regeneration" width="24%" align="top"/></a>
-<a href="https://eu.kobotoolbox.org/#/forms/ajw7YvwXFgCgVaaAiz9Xrm/data/map#gh-dark-mode-only"><img src="cards/gallery-geoodk-dark-a2de1e93.svg#gh-dark-mode-only" alt="GeoODK field survey" width="24%" align="top"/></a><a href="https://eu.kobotoolbox.org/#/forms/ajw7YvwXFgCgVaaAiz9Xrm/data/map#gh-light-mode-only"><img src="cards/gallery-geoodk-light-e49826a4.svg#gh-light-mode-only" alt="GeoODK field survey" width="24%" align="top"/></a>
-<a href="https://seamusrobertmurphy.github.io/monte-carlo-trees/#gh-dark-mode-only"><img src="cards/gallery-mctools-dark-65c5146f.svg#gh-dark-mode-only" alt="Monte Carlo tools" width="24%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/monte-carlo-trees/#gh-light-mode-only"><img src="cards/gallery-mctools-light-0e8dd3be.svg#gh-light-mode-only" alt="Monte Carlo tools" width="24%" align="top"/></a>
-<a href="https://seamusrobertmurphy.github.io/allometric-model-validation/#gh-dark-mode-only"><img src="cards/gallery-allometry-dark-830055d4.svg#gh-dark-mode-only" alt="Allometry validator" width="24%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/allometric-model-validation/#gh-light-mode-only"><img src="cards/gallery-allometry-light-186dedbf.svg#gh-light-mode-only" alt="Allometry validator" width="24%" align="top"/></a>
-<a href="https://seamusrobertmurphy.github.io/disturbance-embeddings/#gh-dark-mode-only"><img src="cards/gallery-embeddings-dark-1a41d9f1.svg#gh-dark-mode-only" alt="Disturbance embeddings" width="24%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/disturbance-embeddings/#gh-light-mode-only"><img src="cards/gallery-embeddings-light-8c210d15.svg#gh-light-mode-only" alt="Disturbance embeddings" width="24%" align="top"/></a>
-<a href="https://seamusrobertmurphy.github.io/disturbance-viewer/#gh-dark-mode-only"><img src="cards/gallery-viewer-dark-6e6c3515.svg#gh-dark-mode-only" alt="Disturbance GeoLibre" width="24%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/disturbance-viewer/#gh-light-mode-only"><img src="cards/gallery-viewer-light-aa8761db.svg#gh-light-mode-only" alt="Disturbance GeoLibre" width="24%" align="top"/></a>
-<a href="https://github.com/seamusrobertmurphy/beetle-topography-and-wind-study#gh-dark-mode-only"><img src="cards/gallery-wind-dark-aa760f31.svg#gh-dark-mode-only" alt="Beetle topography and wind" width="24%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/beetle-topography-and-wind-study#gh-light-mode-only"><img src="cards/gallery-wind-light-6a80cfd5.svg#gh-light-mode-only" alt="Beetle topography and wind" width="24%" align="top"/></a>
-<a href="https://github.com/seamusrobertmurphy/canadian-allometry-assessments#gh-dark-mode-only"><img src="cards/gallery-bark-dark-ecfdedfb.svg#gh-dark-mode-only" alt="Canadian allometry" width="24%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/canadian-allometry-assessments#gh-light-mode-only"><img src="cards/gallery-bark-light-2b945b73.svg#gh-light-mode-only" alt="Canadian allometry" width="24%" align="top"/></a>
-<a href="https://github.com/seamusrobertmurphy/enhanced-forest-inventory-model-assessment#gh-dark-mode-only"><img src="cards/gallery-efi-dark-0e40de85.svg#gh-dark-mode-only" alt="Enhanced forest inventory" width="24%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/enhanced-forest-inventory-model-assessment#gh-light-mode-only"><img src="cards/gallery-efi-light-cd66d008.svg#gh-light-mode-only" alt="Enhanced forest inventory" width="24%" align="top"/></a>
-<a href="https://github.com/seamusrobertmurphy/ipcc-carbon-gains#gh-dark-mode-only"><img src="cards/gallery-carbon-dark-b7813182.svg#gh-dark-mode-only" alt="IPCC soil carbon gains" width="24%" align="top"/></a><a href="https://github.com/seamusrobertmurphy/ipcc-carbon-gains#gh-light-mode-only"><img src="cards/gallery-carbon-light-c0e39b96.svg#gh-light-mode-only" alt="IPCC soil carbon gains" width="24%" align="top"/></a>
-<a href="https://seamusrobertmurphy.github.io/VM0048/#gh-dark-mode-only"><img src="cards/gallery-vm0048-dark-8ceb15d6.svg#gh-dark-mode-only" alt="VM0048 guide" width="24%" align="top"/></a><a href="https://seamusrobertmurphy.github.io/VM0048/#gh-light-mode-only"><img src="cards/gallery-vm0048-light-19e123a1.svg#gh-light-mode-only" alt="VM0048 guide" width="24%" align="top"/></a>
+<a href="https://seamusrobertmurphy.github.io/gisborne-forest-stocking-density/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-gisborne-dark-853d995c.svg"><img src="cards/gallery-gisborne-light-f0186efc.svg" alt="LiDAR tree crowns" width="24%" align="top"/></picture></a>
+<a href="https://seamusrobertmurphy.github.io/la-ronge-variable-tree-heights/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-heights-dark-11153e5a.svg"><img src="cards/gallery-heights-light-e61ca868.svg" alt="La Ronge tree heights" width="24%" align="top"/></picture></a>
+<a href="https://seamusrobertmurphy.github.io/ash-dieback-stem-map/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-ash-dark-9f95445a.svg"><img src="cards/gallery-ash-light-2e0371ec.svg" alt="LiDAR ash dieback" width="24%" align="top"/></picture></a>
+<a href="https://github.com/seamusrobertmurphy/deforisk-congo"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-market-dark-8f79d4b9.svg"><img src="cards/gallery-market-light-50591306.svg" alt="Congo deforestation" width="24%" align="top"/></picture></a>
+<a href="https://training-resource.github.io/uncertainty/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-ndvi-dark-04b5c12a.svg"><img src="cards/gallery-ndvi-light-a95862bb.svg" alt="REDD+ uncertainty training" width="24%" align="top"/></picture></a>
+<a href="https://seamusrobertmurphy.github.io/wildfire-fuel-mapping-CFFDRS-2.0/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-isi-dark-22a653ab.svg"><img src="cards/gallery-isi-light-67215d8c.svg" alt="CFFDRS fire danger" width="24%" align="top"/></picture></a>
+<a href="https://github.com/seamusrobertmurphy/darkwoods_seedlings"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-seedlings-dark-382e056d.svg"><img src="cards/gallery-seedlings-light-30634876.svg" alt="Conifer regeneration" width="24%" align="top"/></picture></a>
+<a href="https://eu.kobotoolbox.org/#/forms/ajw7YvwXFgCgVaaAiz9Xrm/data/map"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-geoodk-dark-a2de1e93.svg"><img src="cards/gallery-geoodk-light-e49826a4.svg" alt="GeoODK field survey" width="24%" align="top"/></picture></a>
+<a href="https://seamusrobertmurphy.github.io/monte-carlo-trees/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-mctools-dark-65c5146f.svg"><img src="cards/gallery-mctools-light-0e8dd3be.svg" alt="Monte Carlo tools" width="24%" align="top"/></picture></a>
+<a href="https://seamusrobertmurphy.github.io/allometric-model-validation/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-allometry-dark-830055d4.svg"><img src="cards/gallery-allometry-light-186dedbf.svg" alt="Allometry validator" width="24%" align="top"/></picture></a>
+<a href="https://seamusrobertmurphy.github.io/disturbance-embeddings/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-embeddings-dark-1a41d9f1.svg"><img src="cards/gallery-embeddings-light-8c210d15.svg" alt="Disturbance embeddings" width="24%" align="top"/></picture></a>
+<a href="https://seamusrobertmurphy.github.io/disturbance-viewer/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-viewer-dark-6e6c3515.svg"><img src="cards/gallery-viewer-light-aa8761db.svg" alt="Disturbance GeoLibre" width="24%" align="top"/></picture></a>
+<a href="https://github.com/seamusrobertmurphy/beetle-topography-and-wind-study"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-wind-dark-aa760f31.svg"><img src="cards/gallery-wind-light-6a80cfd5.svg" alt="Beetle topography and wind" width="24%" align="top"/></picture></a>
+<a href="https://github.com/seamusrobertmurphy/canadian-allometry-assessments"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-bark-dark-ecfdedfb.svg"><img src="cards/gallery-bark-light-2b945b73.svg" alt="Canadian allometry" width="24%" align="top"/></picture></a>
+<a href="https://github.com/seamusrobertmurphy/enhanced-forest-inventory-model-assessment"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-efi-dark-0e40de85.svg"><img src="cards/gallery-efi-light-cd66d008.svg" alt="Enhanced forest inventory" width="24%" align="top"/></picture></a>
+<a href="https://github.com/seamusrobertmurphy/ipcc-carbon-gains"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-carbon-dark-b7813182.svg"><img src="cards/gallery-carbon-light-c0e39b96.svg" alt="IPCC soil carbon gains" width="24%" align="top"/></picture></a>
+<a href="https://seamusrobertmurphy.github.io/VM0048/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gallery-vm0048-dark-8ceb15d6.svg"><img src="cards/gallery-vm0048-light-19e123a1.svg" alt="VM0048 guide" width="24%" align="top"/></picture></a>
 
 ----------------------------------------------------------------------
