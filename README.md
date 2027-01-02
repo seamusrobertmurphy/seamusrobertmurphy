@@ -4,7 +4,7 @@
 
 ----------------------------------------------------------------------
 
-I am a forester interested in enhanced inventories, landcover mapping, 
+I am a forester interested in enhanced forest inventories, landcover mapping, 
 and disturbance ecology patterns. Past repositories include resource-use
 mapping, household consumption and value chain analysis. Happy coding.
 
